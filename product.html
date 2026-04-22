@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="View luxury watch details including gallery, price, technical specifications, and purchase actions."
+    />
+    <title>Product Detail | Chronos Elite</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="index.html">CHRONOS <span>ELITE</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a class="active" href="product.html">Product</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="product-layout">
+        <div class="reveal">
+          <div class="gallery-main">
+            <img
+              id="mainProductImage"
+              src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1200&q=80"
+              alt="Aurum Sovereign watch"
+            />
+          </div>
+          <div class="thumbs">
+            <button
+              class="active"
+              data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1200&q=80"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=300&q=80"
+                alt="Front angle"
+              />
+            </button>
+            <button
+              data-image="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1200&q=80"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=300&q=80"
+                alt="Side angle"
+              />
+            </button>
+            <button
+              data-image="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1200&q=80"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=300&q=80"
+                alt="Close dial"
+              />
+            </button>
+            <button
+              data-image="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1200&q=80"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=300&q=80"
+                alt="Wrist shot"
+              />
+            </button>
+          </div>
+        </div>
+
+        <article class="about-card reveal">
+          <p class="kicker">Signature Model</p>
+          <h1>Aurum Sovereign</h1>
+          <h2>$9,800</h2>
+          <p>
+            A statement in modern haute horlogerie, the Aurum Sovereign blends
+            architectural lines with precious finishing for collectors who value
+            prestige and precision.
+          </p>
+          <div class="btn-row" style="justify-content: flex-start">
+            <a class="btn primary" href="contact.html">Buy Now</a>
+            <a class="btn ghost" href="shop.html">Add to Cart</a>
+          </div>
+
+          <ul class="specs">
+            <li>Case Material: 18K Gold with ceramic bezel</li>
+            <li>Movement: Swiss automatic chronometer</li>
+            <li>Water Resistance: 100m / 10 ATM</li>
+            <li>Power Reserve: 72 hours</li>
+            <li>Strap: Hand-stitched alligator leather</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <article class="footer-col">
+            <h3>Chronos Elite</h3>
+            <p>
+              A global luxury watch house focused exclusively on latest-design
+              timepieces crafted with precision, heritage, and modern elegance.
+            </p>
+            <p>
+              We curate premium collections for collectors who value innovation,
+              artistry, and enduring performance.
+            </p>
+          </article>
+          <article class="footer-col">
+            <h3>Collections</h3>
+            <ul>
+              <li><a href="shop.html">Men's Collection</a></li>
+              <li><a href="shop.html">Women's Collection</a></li>
+              <li><a href="shop.html">Luxury Editions</a></li>
+              <li><a href="shop.html">Sports Watches</a></li>
+              <li><a href="shop.html">Smart Watches</a></li>
+            </ul>
+          </article>
+          <article class="footer-col">
+            <h3>Client Services</h3>
+            <ul>
+              <li><a href="contact.html">Private Appointments</a></li>
+              <li><a href="contact.html">Global Concierge</a></li>
+              <li><a href="contact.html">Warranty & Care</a></li>
+              <li><a href="contact.html">Delivery Support</a></li>
+              <li><a href="about.html">Craftsmanship Story</a></li>
+            </ul>
+          </article>
+          <article class="footer-col">
+            <h3>Stay Updated</h3>
+            <p>
+              Receive latest arrivals, limited editions, and private event
+              invites directly from Chronos Elite.
+            </p>
+            <form class="newsletter">
+              <input type="email" placeholder="Email address" />
+              <button class="btn primary" type="submit">Subscribe</button>
+            </form>
+          </article>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 Chronos Elite. All rights reserved.</small>
+          <small>Geneva | Dubai | London | New York</small>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

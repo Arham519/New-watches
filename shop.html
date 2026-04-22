@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse the Chronos Elite luxury watch collection by brand, price, type, and new arrivals."
+    />
+    <title>Shop Collection | Chronos Elite</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="index.html">CHRONOS <span>ELITE</span></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="shop.html">Shop</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <div class="section-title reveal">
+          <h1>Collection</h1>
+          <p>Explore only latest-design watches from our premium global edit.</p>
+        </div>
+
+        <div class="filters reveal">
+          <select id="filterBrand" aria-label="Filter by brand">
+            <option>All</option>
+            <option>Aurum</option>
+            <option>Vesper</option>
+            <option>Lumine</option>
+            <option>Nexo</option>
+          </select>
+          <select id="filterPrice" aria-label="Filter by price">
+            <option value="All">All Prices</option>
+            <option value="0-5000">Under $5,000</option>
+            <option value="5000-8000">$5,000 - $8,000</option>
+            <option value="8000+">Over $8,000</option>
+          </select>
+          <select id="filterType" aria-label="Filter by type">
+            <option>All</option>
+            <option>Men</option>
+            <option>Women</option>
+            <option>Luxury</option>
+            <option>Sports</option>
+            <option>Smart</option>
+          </select>
+          <select id="filterNew" aria-label="Filter new arrivals">
+            <option value="All">All Watches</option>
+            <option value="Yes">New Arrivals</option>
+          </select>
+        </div>
+
+        <div class="grid watch-grid" id="shopGrid"></div>
+      </section>
+
+      <section>
+        <div class="section-title reveal">
+          <h2>Collection Highlights</h2>
+          <p>
+            Explore editorial picks selected for latest styling, material
+            quality, and movement innovation.
+          </p>
+        </div>
+        <div class="grid watch-grid compact">
+          <article class="media-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1000&q=80"
+              alt="Chronograph close view"
+              loading="lazy"
+            />
+          </article>
+          <article class="media-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80"
+              alt="Premium watch on dark background"
+              loading="lazy"
+            />
+          </article>
+          <article class="media-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1509048191080-d2e5d70f25de?auto=format&fit=crop&w=1000&q=80"
+              alt="Luxury watch detail"
+              loading="lazy"
+            />
+          </article>
+          <article class="media-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1000&q=80"
+              alt="Modern luxury wristwatch"
+              loading="lazy"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <article class="content-block reveal">
+          <h2>Curated for New Design Collectors</h2>
+          <p>
+            Our shop focuses strictly on modern-generation luxury watches with
+            elevated aesthetics and practical performance standards. Every model
+            listed here passes visual quality review and movement reliability
+            checks before appearing in our catalog.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <article class="footer-col">
+            <h3>Chronos Elite</h3>
+            <p>
+              A global luxury watch house focused exclusively on latest-design
+              timepieces crafted with precision, heritage, and modern elegance.
+            </p>
+            <p>
+              We curate premium collections for collectors who value innovation,
+              artistry, and enduring performance.
+            </p>
+          </article>
+          <article class="footer-col">
+            <h3>Collections</h3>
+            <ul>
+              <li><a href="shop.html">Men's Collection</a></li>
+              <li><a href="shop.html">Women's Collection</a></li>
+              <li><a href="shop.html">Luxury Editions</a></li>
+              <li><a href="shop.html">Sports Watches</a></li>
+              <li><a href="shop.html">Smart Watches</a></li>
+            </ul>
+          </article>
+          <article class="footer-col">
+            <h3>Client Services</h3>
+            <ul>
+              <li><a href="contact.html">Private Appointments</a></li>
+              <li><a href="contact.html">Global Concierge</a></li>
+              <li><a href="contact.html">Warranty & Care</a></li>
+              <li><a href="contact.html">Delivery Support</a></li>
+              <li><a href="about.html">Craftsmanship Story</a></li>
+            </ul>
+          </article>
+          <article class="footer-col">
+            <h3>Stay Updated</h3>
+            <p>
+              Receive latest arrivals, limited editions, and private event
+              invites directly from Chronos Elite.
+            </p>
+            <form class="newsletter">
+              <input type="email" placeholder="Email address" />
+              <button class="btn primary" type="submit">Subscribe</button>
+            </form>
+          </article>
+        </div>
+        <div class="footer-bottom">
+          <small>© 2026 Chronos Elite. All rights reserved.</small>
+          <small>Geneva | Dubai | London | New York</small>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
